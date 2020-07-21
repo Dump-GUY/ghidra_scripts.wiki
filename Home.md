@@ -33,8 +33,7 @@ For now here is the possibility which works like charm.
    
    CDT 8.6.0 Installing:
    Go to Help --> Install New Software --> Click Add --> Fill Name:CDT  Location:http://download.eclipse.org/tools/cdt/releases/8.6
-   Click Add --> Check All --> Next --> Next --> Next --> Accept and Finish
-   Exit Eclipse
+   Click Add --> Check All --> Next --> Next --> Next --> Accept and Finish --> Exit Eclipse
 
 5. Download and unzip Ghidra SRE 9.0.4: https://ghidra-sre.org/ghidra_9.0.4_PUBLIC_20190516.zip
    Run Ghidra and specify location of JDK home directory: example:C:\Program Files\OpenJDK\openjdk-11.0.7_10
