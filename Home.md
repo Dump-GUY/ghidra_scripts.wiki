@@ -28,6 +28,7 @@ For now here is the possibility which works like charm.
    PyDev 6.3.1 Installing:
    Go to Help --> Install New Software --> Click Add --> Fill Name:Pydev  Location:http://www.pydev.org/update_sites/6.3.1/
    Click Add --> Check All --> Next --> Next --> Accept and Finish
+
 ![](https://github.com/Dump-GUY/ghidra_scripts/blob/master/Images/Pydev_Install.PNG)
    
    CDT 8.6.0 Installing:
