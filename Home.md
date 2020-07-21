@@ -50,7 +50,7 @@ For now here is the possibility which works like charm.
    "GhidraDevUser Consent" Message box pops up to ensure you want to enable opening ports for communication between Eclipse and Ghidra --> 
     Click Yes -->  Allow access if WinDEF firewall pops up.     
     "Unable to open script" message box pops up --> Click yes to create new project "Ghidra Scripting" --> Click Next --> 
-    Next (It would link all Ghidra scripts to the project)
+    Next (It will link all Ghidra scripts to the project)
 
 ![](https://github.com/Dump-GUY/ghidra_scripts/blob/master/Images/GhidraScripting_project_creation%20.PNG)
 
