@@ -76,7 +76,7 @@ You can create new script via GhidraDev tab --> new --> Ghidra Script
 
 ![](https://github.com/Dump-GUY/ghidra_scripts/blob/master/Images/NEW_Script_debug.png)
 
-For your pleasure --> Click Windows --> Preferences --> General --> Appearance--> Theme -->Dark --> Apply and Close
+For your pleasure --> Click Window in Eclipse --> Preferences --> General --> Appearance--> Theme --> Dark --> Apply and Close
     
 Happy Scripting :)
 
