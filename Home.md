@@ -54,6 +54,7 @@ For now here is the possibility which works like charm.
 
 ![](https://github.com/Dump-GUY/ghidra_scripts/blob/master/Images/GhidraScripting_project_creation%20.PNG)
 
+
     Choose Ghidra Installation directory: example "C:\Users\XXX\Desktop\GHIDRA\ghidra_9.0.4_PUBLIC_20190516\ghidra_9.0.4"
     Python Support --> Check enable Python--> Click "+" button --> message box pops up to inform you that Jython interpreter was found boundled in 
     Ghidra installation directory --> Click Yes to use it--> Finish.
