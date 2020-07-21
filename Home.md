@@ -28,7 +28,7 @@ For now here is the possibility which works like charm.
    PyDev 6.3.1 Installing:
    Go to Help --> Install New Software --> Click Add --> Fill Name:Pydev  Location:http://www.pydev.org/update_sites/6.3.1/
    Click Add --> Check All --> Next --> Next --> Accept and Finish
-
+![](https://github.com/Dump-GUY/ghidra_scripts/blob/master/Images/Pydev_Install.PNG)
    
    CDT 8.6.0 Installing:
    Go to Help --> Install New Software --> Click Add --> Fill Name:CDT  Location:http://download.eclipse.org/tools/cdt/releases/8.6
@@ -51,6 +51,9 @@ For now here is the possibility which works like charm.
     Click Yes -->  Allow access if WinDEF firewall pops up.     
     "Unable to open script" message box pops up --> Click yes to create new project "Ghidra Scripting" --> Click Next --> 
     Next (It would link all Ghidra scripts to the project)
+
+![](https://github.com/Dump-GUY/ghidra_scripts/blob/master/Images/GhidraScripting_project_creation%20.PNG)
+
     Choose Ghidra Installation directory: example "C:\Users\XXX\Desktop\GHIDRA\ghidra_9.0.4_PUBLIC_20190516\ghidra_9.0.4"
     Python Support --> Check enable Python--> Click "+" button --> message box pops up to inform you that Jython interpreter was found boundled in 
     Ghidra installation directory --> Click Yes to use it--> Finish.
@@ -70,6 +73,7 @@ Run script which you want to debug and where you added some breakpoints via (Dis
 For developing your own Ghidra scripts I would recommend to put them in the "User Home Script Directory" --> example "C:\Users\XXX\ghidra_scripts"
 You can create new script via GhidraDev tab --> new --> Ghidra Script
 
+![](https://github.com/Dump-GUY/ghidra_scripts/blob/master/Images/NEW_Script_debug.png)
 
 For your pleasure --> Click Windows --> Preferences --> General --> Appearance--> Theme -->Dark --> Apply and Close
     
